@@ -1,5 +1,5 @@
 # 🚀 ICE Engineering & AI Simulation Projects
-**Developer:** Istiak (Apu Reh) — Department of Information & Communication Engineering (ICE)  
+**Developer:** Istiak  — Department of Information & Communication Engineering (ICE)  
 📍 Bangladesh Army University of Engineering & Technology (BAUET), Natore
 
 ---
